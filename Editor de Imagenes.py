@@ -778,7 +778,6 @@ class VisorEditorApp:
         "fjcoronati@gmail.com",
         "mfedullo@gmail.com",
         "lafortaleza246@gmail.com",
-        "Katsukibakugouteamo20@gmail.com",
     ]
     opcion_seleccionada.set(lista_correos[0])
 
