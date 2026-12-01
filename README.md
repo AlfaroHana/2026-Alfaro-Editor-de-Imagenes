@@ -404,8 +404,10 @@ El factor **`1.35`** permite reservar espacio para el encabezado, el mensaje y l
 ## Librerías de terceros
 
 - **`PIL` / `Pillow` (`Image`, `ImageEnhance`, `ImageFilter`, `ImageOps`, `ImageTk`)**: para abrir, procesar, transformar, aplicar filtros/ajustes y mostrar imágenes en **Tkinter**.
+---
 
 **Autor**
+
 Desarrollado por:
 
 Hana Alfaro
